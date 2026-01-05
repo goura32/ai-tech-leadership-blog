@@ -1,0 +1,18 @@
+title: AI Tech Leadership Blog
+description: 業務で使われるAIを設計・リードするための思考ログ
+theme: minima
+
+author:
+  name: Noriaki Oshima
+  email: your-email@example.com
+
+markdown: kramdown
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+header_pages:
+  - about.md
+
+show_excerpts: true
