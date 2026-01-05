@@ -2,6 +2,8 @@
 layout: post
 title: "建設特化LLMをどう育てるか"
 excerpt: "汎用モデルを“業務で勝てるAI”に変えるための設計視点"
+categories: [特化LLM]
+tags: ["特化LLM", "RAG", "学習戦略"]
 ---
 # 建設特化LLMをどう育てるか  
 ## ― 汎用モデルを“業務で勝てるAI”に変えるための設計視点 ―

@@ -2,6 +2,8 @@
 layout: post
 title: "業務AIのKPIをどう設計するか"
 excerpt: "「精度が高いAI」が失敗する理由"
+categories: [KPI]
+tags: ["KPI", "業務影響", "フェーズ別指標"]
 ---
 # 業務AIのKPIをどう設計するか  
 ## ― 「精度が高いAI」が失敗する理由 ―

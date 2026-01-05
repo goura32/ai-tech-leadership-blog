@@ -2,6 +2,8 @@
 layout: post
 title: "AIコーディング支援ツールは本当に生産性を上げたのか？"
 excerpt: "Cursor / Copilot を実務で使って見えた現実"
+categories: [開発ツール]
+tags: ["Copilot", "生産性", "レビュー基準"]
 ---
 # AIコーディング支援ツールは本当に生産性を上げたのか？  
 ## ― Cursor / Copilot を実務で使って見えた現実 ―

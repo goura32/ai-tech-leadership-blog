@@ -2,6 +2,8 @@
 layout: post
 title: "業務AIの品質をどう保証するか"
 excerpt: "LLM・RAG・AIエージェントの評価設計"
+categories: [品質保証]
+tags: ["品質保証", "評価", "ガードレール"]
 ---
 # 業務AIの品質をどう保証するか  
 ## ― LLM・RAG・AIエージェントの評価設計 ―

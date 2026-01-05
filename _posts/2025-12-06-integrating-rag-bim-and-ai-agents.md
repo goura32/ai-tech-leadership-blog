@@ -2,6 +2,8 @@
 layout: post
 title: "RAG × BIM × AIエージェントをどう統合するか"
 excerpt: "建設ドメイン特化AIのアーキテクチャ構想"
+categories: [アーキテクチャ]
+tags: ["RAG", "BIM", "エージェント", "統合設計"]
 ---
 # RAG × BIM × AIエージェントをどう統合するか  
 ## ― 建設ドメイン特化AIのアーキテクチャ構想 ―
