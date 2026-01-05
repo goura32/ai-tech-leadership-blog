@@ -73,18 +73,18 @@ RAG、AIエージェント、BIMなどの技術を
 
 ## 記事一覧
 
-1. `01-rag-is-not-just-plug-and-play.md`  
-2. `02-why-fully-automated-ai-agents-fail.md`  
-3. `03-bim-data-is-hard-because-of-structure.md`  
-4. `04-what-i-expect-from-an-ai-tech-lead.md`  
-5. `05-do-ai-coding-tools-really-improve-productivity.md`  
-6. `06-integrating-rag-bim-and-ai-agents.md`  
-7. `07-why-enterprise-ai-projects-die-at-poc.md`  
-8. `08-how-to-grow-domain-specific-llm-for-construction.md`  
-9. `09-how-to-ensure-quality-of-enterprise-ai.md`  
-10. `10-my-first-90-days-as-an-ai-tech-lead.md`  
-11. `11-defining-kpi-for-business-ai.md`  
-12. `12-ai-tech-lead-interview-qa.md`  
+1. `2025-12-01-rag-is-not-just-plug-and-play.md`  
+2. `2025-12-02-why-fully-automated-ai-agents-fail.md`  
+3. `2025-12-03-bim-data-is-hard-because-of-structure.md`  
+4. `2025-12-04-what-i-expect-from-an-ai-tech-lead.md`  
+5. `2025-12-05-do-ai-coding-tools-really-improve-productivity.md`  
+6. `2025-12-06-integrating-rag-bim-and-ai-agents.md`  
+7. `2025-12-07-why-enterprise-ai-projects-die-at-poc.md`  
+8. `2025-12-08-how-to-grow-domain-specific-llm-for-construction.md`  
+9. `2025-12-09-how-to-ensure-quality-of-enterprise-ai.md`  
+10. `2025-12-10-my-first-90-days-as-an-ai-tech-lead.md`  
+11. `2025-12-11-defining-kpi-for-business-ai.md`  
+12. `2025-12-12-ai-tech-lead-interview-qa.md`  
 
 ---
 
